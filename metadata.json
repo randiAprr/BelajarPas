@@ -1,0 +1,6 @@
+{
+  "name": "BelajarPas",
+  "description": "Tes gaya belajar interaktif 2 menit untuk siswa SMA dan mahasiswa. Temukan tipe Visual, Auditori, atau Kinestetik lengkap dengan tips belajar praktis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
